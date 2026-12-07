@@ -1,0 +1,18 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Serum 2",
+            "categoria": "Plugin",
+            "precio": 29.99,
+            "licencia": "Comercial"
+        },
+        {
+            "id": 2,
+            "nombre": "Sample Pack",
+            "categoria": "Sample",
+            "precio": 14.99,
+            "licencia": "Comercial"
+        }
+    ]
+}

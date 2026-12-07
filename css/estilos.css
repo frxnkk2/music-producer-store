@@ -1,0 +1,151 @@
+/* ESTILOS GENERALES */
+
+body {
+    font-family: Verdana, Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #000000;
+    margin: 0;
+}
+
+/* CABECERA */
+
+header {
+    background-color: #2c2c2c;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header a {
+    color: #7d2cff;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+/* MENÚ */
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #7d2cff;
+}
+
+/* CONTENIDO */
+
+main {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+}
+
+/* IMÁGENES */
+
+img {
+    width: 600px;
+    max-width: 100%;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* TÍTULOS */
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    color: #2c2c2c;
+    border-bottom: 2px solid #7d2cff;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #444444;
+}
+
+/* TABLAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #2c2c2c;
+    color: white;
+}
+
+th,
+td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* FORMULARIO */
+
+form {
+    width: 60%;
+}
+
+label,
+input,
+textarea {
+    display: block;
+    width: 100%;
+}
+
+input,
+textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+button {
+    background-color: #7d2cff;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5c1ec0;
+}
+
+/* PIE */
+
+footer {
+    background-color: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
